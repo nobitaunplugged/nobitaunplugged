@@ -4,7 +4,7 @@
 - 🔭 **I’m currently working on:** Glacierhosting.com , MATRIX DEVELOPMENT
 - 👯 **I’m looking to collaborate on:** MATRIX DEVELOPMENT
 - 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** https://discord.gg/N5JESnExu2
+- 📫 **How to reach me:** [https://discord.gg/N5JESnExu2](https://discord.gg/dEAu566Xxg )
 - 😄 **Pronouns:** ɳσɓเƭα ^!
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
